@@ -122,7 +122,9 @@ As an additional effect, you can add either of these tags after the command:
 - **"It's super effective!":** the level of the move is doubled.
 - **"It's not very effective.":** the level of the move is halved.
 
-### Math Damage:** (reduce the HP of the opposing pokémon by the HP of the user)
+### Math Damage:
+
+Reduce the HP of the opposing pokémon by the HP of the user.
 
 ```
 <pokémon> uses <move>!
