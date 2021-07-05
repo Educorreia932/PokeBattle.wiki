@@ -200,6 +200,7 @@ Each condition only works if the HP totals are right:
 - **Freeze** requires the two active pokémon to have matching HP totals.
 - **Paralyze** requires the two active pokémon to have non-matching HP totals.
 - **Sleep** requires the opposing active pokémon to have less HP than the pokémon "using" the move.
+
 If a status condition is inflicted, the next command is skipped.
 
 ### Jump
