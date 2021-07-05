@@ -1,25 +1,27 @@
-== Header ==
+# Header 
 When making a PokeBattle program, you must start by naming all of the Pokemon and trainers in the battle. No two Pokemon can have the same name. Use this header:
 
- Trainer 1: *trainer*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
- Trainer 2: *trainer*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
-  *pokemon*
+```
+Trainer 1: *trainer*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
+Trainer 2: *trainer*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
+*pokemon*
  
- Battle Start!
- Turn 0:
- *trainer*: *pokemon* Go!
- *trainer*: *pokemon* Go!
+Battle Start!
+Turn 0:
+*trainer*: *pokemon* Go!
+*trainer*: *pokemon* Go!
+```
 
 The Pokemon listed with Turn 0 are the starting Active Pokemon.
 
@@ -31,7 +33,7 @@ At the end of the program, you must include this footer:
 
 Name whichever trainer you want as the winner; it doesn't matter.
 
-== Pokemon ==
+# Pokemon 
 '''Variables:'''<br />
 Each Pokemon stores a single variable. This variable is the Pokemon's HP. Each Pokemon starts the battle/program with 5 HP. There is no maximum or minimum HP. Being at 0 or less HP has no special effect.<br />
 <br />
@@ -44,7 +46,7 @@ In both modes, no Pokemon name is allowed to be used on both teams.<br />
 '''Pokemon and Moves:'''<br />
 There are no limits regarding which Pokemon can use which moves.<br />
 
-== Syntax ==
+# Syntax 
 All commands must be done in the following format:
 
  Turn 1:
@@ -68,7 +70,7 @@ A move is from a trainer if:<br />
 * It starts with the trainers name, or
 * It starts with the trainers active Pokemon.
 
-== Commands/Moves ==
+# Commands/Moves 
 '''Nothing:''' (does nothing)<br />
 <nowiki>*trainer*</nowiki> tried to run away! You can't run from a trainer battle!<br />
 <nowiki>*pokemon*</nowiki> flinches!<br />
